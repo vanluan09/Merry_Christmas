@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Một tấm thiệp nhỏ gửi đến bạn.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thiệp Mừng Chúa Giáng Sinh & Năm Mới 2027">
+<meta property="og:description" content="Một tấm thiệp nhỏ gửi đến bạn.">
+<title>Thiệp Mừng Chúa Giáng Sinh & Năm Mới 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Pacifico&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="bgi" style="--i:0;--bp:50% 58%;background-image:url(images/anh-01.webp)"></div><div class="bgi" style="--i:1;--bp:62% 72%;background-image:url(images/anh-02.webp)"></div><div class="bgi" style="--i:2;--bp:50% 60%;background-image:url(images/anh-03.webp)"></div><div class="bgi" style="--i:3;--bp:68% 70%;background-image:url(images/anh-04.webp)"></div><div class="bgi" style="--i:4;--bp:45% 60%;background-image:url(images/anh-05.webp)"></div><div class="bgi" style="--i:5;--bp:30% 62%;background-image:url(images/anh-06.webp)"></div><div class="bgi" style="--i:6;--bp:50% 50%;background-image:url(images/anh-07.webp)"></div><div class="bgi" style="--i:7;--bp:50% 50%;background-image:url(images/anh-08.webp)"></div><div class="bgi" style="--i:8;--bp:50% 55%;background-image:url(images/anh-09.webp)"></div><div class="bgv"></div></div>
+<div class="aurora a1"></div><div class="aurora a2"></div>
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="fw" aria-hidden="true"></canvas>
+<svg class="land" id="land" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+
+<svg class="church" viewBox="0 0 120 140" aria-hidden="true">
+<g fill="#08122e"><rect x="10" y="72" width="62" height="58"/><polygon points="5,74 41,46 77,74"/><rect x="76" y="44" width="26" height="86"/><polygon points="74,44 89,12 104,44"/></g>
+<path d="M89 12V0M84 5h10" stroke="#e8c36a" stroke-width="2.2" stroke-linecap="round"/>
+<g fill="#ffd98a" class="win"><path d="M20 96v-12a6 6 0 0 1 12 0v12z"/><path d="M48 96v-12a6 6 0 0 1 12 0v12z"/><path d="M84 70v-8a5 5 0 0 1 10 0v8z"/><circle cx="41" cy="64" r="5"/></g>
+<rect x="0" y="128" width="120" height="12" fill="#fff"/>
+</svg>
+
+<div class="scene" aria-hidden="true">
+<svg class="star" viewBox="0 0 100 100"><use href="#st"/></svg>
+<div class="beam"></div>
+<svg class="stable" viewBox="0 0 240 170">
+<defs><radialGradient id="wm"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset=".55" stop-color="#ffb84d" stop-opacity=".35"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient></defs>
+<ellipse class="glow" cx="120" cy="112" rx="82" ry="56" fill="url(#wm)"/>
+<path d="M0 150 Q120 128 240 150 V170 H0Z" fill="#fff"/>
+<g fill="#3a281a"><rect x="64" y="84" width="5" height="62"/><rect x="171" y="84" width="5" height="62"/></g>
+<polygon points="52,90 120,38 188,90" fill="#4a3320"/><g stroke="#2c1d11" stroke-width="1.4"><path d="M78 80L120 50M100 82l20-16M140 82l-20-16M162 80l-42-30"/></g>
+<path d="M95 146Q99 112 106 106Q113 112 117 146Z" fill="#2c5fc0"/><circle cx="106" cy="101" r="6" fill="#f1d3b0"/><path d="M99 103q7-10 14 0" fill="#e9eefc"/>
+<path d="M142 146Q145 114 152 108Q159 114 162 146Z" fill="#8a5a33"/><circle cx="152" cy="103" r="6" fill="#f1d3b0"/><path d="M168 96V146" stroke="#6b4423" stroke-width="2"/>
+<path d="M118 146l3-12h12l3 12z" fill="#c9962b"/><circle cx="127" cy="131" r="4.5" fill="#fff"/><circle class="glow" cx="127" cy="131" r="11" fill="#fff6c8" opacity=".5"/>
+<ellipse cx="38" cy="149" rx="11" ry="6.5" fill="#f4f4f4"/><circle cx="29" cy="146" r="3.5" fill="#33302c"/><ellipse cx="206" cy="150" rx="10" ry="6" fill="#f4f4f4"/><circle cx="214" cy="147" r="3.3" fill="#33302c"/>
+</svg>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="st" fill="currentColor"><path d="M50 0L58 42 100 50 58 58 50 100 42 58 0 50 42 42Z"/><path transform="translate(50 50) rotate(45) scale(.55) translate(-50 -50)" d="M50 0L58 42 100 50 58 58 50 100 42 58 0 50 42 42Z"/></g>
+</defs></svg>
+
+
+<main class="stage" id="stage">
+<div class="card" id="card" tabindex="0" role="button" aria-label="Mở hoặc đóng thiệp Giáng Sinh">
+  <div class="base">
+    <div class="face f-inr"><img id="inrimg" alt="Trang phải bên trong thiệp: Hòa chung niềm vui, Mừng Chúa Giáng Sinh, Nguyện chúc" src="images/anh-10.webp"><div class="nm" id="nm">Bạn thân mến</div><div class="wish" id="wish" hidden></div><button class="btn aft" id="aft" type="button">🎁 Hài nhi Giêsu gửi quà cho bạn</button></div>
+    <div class="face f-bk"><img alt="Mặt sau thiệp: Đại Chủng Viện Thánh Giuse Hà Nội" src="images/anh-11.webp"></div>
+  </div>
+  <div class="cover">
+    <div class="face c-fr"><img alt="Mặt trước thiệp: Ngôi Lời đã làm người và cư ngụ giữa chúng ta" src="images/anh-12.webp"></div>
+    <div class="face c-in"><img alt="Trang trái bên trong thiệp: Merry Christmas, Happy New Year 2027" src="images/anh-13.webp"></div>
+  </div>
+</div>
+</main>
+<div class="envwrap" id="envwrap">
+ <div class="env" id="env" role="button" tabindex="0" aria-label="Chạm để mở phong bì thiệp Giáng Sinh">
+  <svg class="p e-back" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="70" rx="1.5" fill="#5e0f1c"/><rect x="1.8" y="2.6" width="96.4" height="64.8" fill="none" stroke="#e8c36a" stroke-opacity=".45" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+  <div class="letter" aria-hidden="true"><img id="limg" alt=""></div>
+  <div class="p e-front">
+   <svg viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b32a3b"/><stop offset="1" stop-color="#7d1626"/></linearGradient></defs><polygon points="0,0 50,39 100,0 100,70 0,70" fill="url(#gF)"/><path d="M0 0L50 39L100 0" fill="none" stroke="#e8c36a" stroke-opacity=".7" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+   <i class="sp s1">✦</i><i class="sp s2">✦</i><i class="sp s3">✧</i><i class="sp s4">✧</i>
+   <div class="addr"><small>Kính gửi</small><b id="en">Bạn thân mến</b></div>
+  </div>
+  <div class="p flapwrap"><svg class="flap" viewBox="0 0 100 39" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f1d2c"/><stop offset="1" stop-color="#c0303f"/></linearGradient></defs><polygon points="0,0 100,0 50,39" fill="url(#gL)"/><path d="M0 0L50 39L100 0" fill="none" stroke="#e8c36a" stroke-opacity=".8" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></div>
+  <div class="p sealwrap"><div class="seal"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="gS" cx=".35" cy=".3"><stop offset="0" stop-color="#fff0b8"/><stop offset=".6" stop-color="#e8c36a"/><stop offset="1" stop-color="#a87a1c"/></radialGradient></defs><circle cx="20" cy="20" r="18" fill="url(#gS)"/><circle cx="20" cy="20" r="14" fill="none" stroke="#a87a1c" stroke-width="1"/><path d="M20 10v21M12.5 17h15" stroke="#7a1520" stroke-width="3.2" stroke-linecap="round"/></svg></div></div>
+ </div>
+ <p class="envhint">Chạm để mở phong bì</p>
+</div>
+<div class="gate" id="gate" role="dialog" aria-label="Chào mừng"><form class="gbox" id="gform" autocomplete="off" novalidate><i class="gs">✦</i><h1>Thiệp Mừng<br>Chúa Giáng Sinh<small>&amp; Năm Mới 2027</small></h1>
+<p class="gl">Xin cho biết họ và tên của bạn để mình ghi lên thiệp nhé</p>
+<input id="gname" type="text" placeholder="Họ và tên của bạn" maxlength="40" autocomplete="name" enterkeyhint="go" aria-label="Họ và tên của bạn">
+<div class="gerr" id="gerr" aria-live="polite"></div>
+<button class="go" id="gbtn" type="submit">🔔 Mở thiệp</button><p>Trang có nhạc nền Giáng Sinh</p></form></div>
+<div class="fwt" id="fwt" aria-hidden="true"><b>Giáng Sinh An Lành</b><span id="fwn"></span></div>
+<button class="fwskip" id="fwskip" type="button" hidden>Chạm để bỏ qua</button>
+<audio id="bgm" loop preload="auto" src="audio/nhac-nen.mp3"></audio>
+<div class="bottom"><p class="hint" id="hint">Chạm vào thiệp để mở</p><div class="note" id="note" hidden><b id="nt"></b><span id="nb"></span></div></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Quà từ Hài nhi Giêsu"><div class="box"><button class="x" id="x" type="button" aria-label="Đóng">×</button>
+<h2 id="sh2">Hài nhi Giêsu gửi quà cho bạn</h2>
+<div class="pane on" id="pa"><div class="gift" id="gift" aria-hidden="true">🎁</div><p id="gp">Hài nhi Giêsu đang gửi quà đến cho bạn…</p>
+<div class="res" id="res" hidden><q id="rv"></q><cite id="rr"></cite><p class="bl" id="bl"></p><div class="sa"><b id="sn"></b><span id="sg"></span><em id="sq"></em></div><div class="row"><button class="go" id="tore" type="button">Gợi ý quà tặng người ấy 🎁</button></div></div></div>
+<div class="pane" id="pb"><p id="gpick">Hãy để vòng quay gợi ý món quà tặng người ấy.</p><p class="small" style="margin-top:.2rem" id="gh">Bấm nút GO ở giữa vòng quay. Kim dừng ở món nào, bạn nhận món đó nhé.</p>
+<div class="gifts" id="gifts"></div>
+<div class="gres" id="gres" hidden><img class="gimg" id="gimg" alt=""><b class="gn" id="gn"></b><span class="gm" id="gm"></span><hr><p class="small" id="gsend" style="margin:0 0 .2rem">Gửi món quà gợi ý này cho người ấy qua:</p>
+<div class="row"><a class="go" id="rm" href="https://m.me/nguyen.luan.169538" target="_blank" rel="noopener">Messenger</a><a class="go" id="rz" href="https://zalo.me/0349336615" target="_blank" rel="noopener">Zalo</a><a class="go" id="rs" href="sms:0349336615">Tin nhắn SMS</a></div>
+<p class="tip" id="tip"></p><div class="row" style="margin-top:.2rem"><button class="go alt" id="gagain" type="button">Quay lại lần nữa</button></div></div>
+<div class="row"><button class="go alt" id="back" type="button">‹ Quay lại</button></div></div>
+</div></div>
+<script src="js/main.js"></script>
+</body>
+</html>
